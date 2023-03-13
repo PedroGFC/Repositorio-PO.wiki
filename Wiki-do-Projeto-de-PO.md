@@ -20,8 +20,7 @@ O negócio é pensado para grandes centros urbanos, como as regiões metropolita
 
 ## Elementos do Negócio:
 
-(1)	Aplicativo iPark, que faz o intermédio entre o locador e o locatário da vaga;
-
+(1) Aplicativo iPark, que faz o intermédio entre o locador e o locatário da vaga;
 (2) Proprietários (pessoas físicas) de espaços que possam ser usados para estacionamento de veículos (garagens); 
 (3) Proprietários de garagens (estabelecimentos comerciais) que possuam vagas disponíveis para ofertar; 
 (4) Motoristas de veículos automotores que desejam estacionar em áreas onde há alta demanda por vagas.
